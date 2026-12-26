@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+BM_result_*/
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[aA]
+*.[wW][aA][vV]
+*.csv
+*.log
+*.zip
+.env
+.env.*
+Thumbs.db
+.DS_Store
